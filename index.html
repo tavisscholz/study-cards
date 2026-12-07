@@ -602,11 +602,52 @@
     { n: 41, t: ['The Cherokee were ', { a: 'scared', d: ['excited', 'happy', 'eager', 'proud'] }, ' to use the new written language at first.'] }
   ];
 
+  // Level 5: Ch 26–28 — the Civil War in Tennessee, Reconstruction, Fisk,
+  // the Black Codes and Jim Crow. Spelling follows the textbook (siege,
+  // segregate, Clinton); wording follows the worksheet. Item 31 uses the
+  // 1960s (the next Black legislator was elected in 1964).
+  var ITEMS_5 = [
+    { n: 1,  t: ['Being ', { a: 'loyal', d: ['vagrant', 'inferior', 'discriminatory', 'angry'] }, ' is showing devotion or faithfulness to someone or something.'] },
+    { n: 2,  t: ['If you act against or in opposition to someone or something, you ', { a: 'oppose', d: ['abolish', 'intimidate', 'secede', 'segregate'] }, ' it.'] },
+    { n: 3,  t: ['To formally withdraw from an alliance or group, especially a political one is to ', { a: 'secede', d: ['oppose', 'abolish', 'segregate', 'intimidate'] }, '.'] },
+    { n: 4,  t: ['The opinion of slavery in Tennessee was based on the number or ', { a: 'plantations', d: ['factories', 'railroads', 'rivers', 'mountains'] }, ' due to the ', { a: 'geography', d: ['population', 'weather', 'railroads', 'government'] }, '.'] },
+    { n: 5,  t: ['Of the 31,000 Tennesseeans that fought for the Union (North) most were probably from the ', { a: 'east', d: ['middle', 'west', 'north', 'south'] }, ' grand division of the state.'] },
+    { n: 6,  t: ['Tennessee finally seceded from the Union on ', { a: 'June 8, 1861', d: ['April 12, 1861', 'June 8, 1865', 'January 1, 1863', 'June 1, 1796'] }, '.'] },
+    { n: 7,  t: ['The ', { a: 'Siege of Fort Donelson', d: ['Battle of Franklin', 'Battle of Shiloh', 'Battle of Nashville', 'Siege of Fort Henry'] }, ' opened up the Cumberland River to the Union army to use to invade the South.'] },
+    { n: 8,  t: ['The ', { a: 'Battle of Franklin', d: ['Battle of Nashville', 'Battle of Shiloh', 'Siege of Fort Donelson', 'Battle of Stones River'] }, ' decimated the Confederate Army of Tennessee with the loss of 14 generals, and more than 6,000 soldiers.'] },
+    { n: 9,  t: [{ a: 'East Tennessee', d: ['Middle Tennessee', 'West Tennessee', 'North Carolina', 'Kentucky'] }, ' was void of plantations due to its mountainous terrain and rocky soil.'] },
+    { n: 10, t: ['Tennessee was an important battleground state due its ', { a: 'location', d: ['population', 'railroads', 'plantations', 'army'] }, ' between the ', { a: 'east coast', d: ['west coast', 'Gulf of Mexico', 'Great Lakes', 'Appalachian Mountains'] }, ' and ', { a: 'Mississippi River', d: ['Cumberland River', 'Tennessee River', 'Ohio River', 'Atlantic Ocean'] }, '.'] },
+    { n: 11, t: ['To separate or restrict a group, especially based on race is to ', { a: 'segregate', d: ['intimidate', 'abolish', 'secede', 'oppose'] }, '.'] },
+    { n: 12, t: ['A ', { a: 'convention', d: ['plantation', 'barracks', 'bureau', 'siege'] }, ' is a gathering of people meeting for a common purpose.'] },
+    { n: 13, t: ['To apply for readmission into the Union, Confederate states had to ', { a: 'ban or abolish', d: ['secede or oppose', 'intimidate or segregate', 'vote or govern', 'cede or lease'] }, '.'] },
+    { n: 14, t: ['The ', { a: 'poll tax', d: ['income tax', 'property tax', 'sales tax', 'land tax'] }, ' was added to the Tennessee Constitution of 1870 to keep the African-American vote low.'] },
+    { n: 15, t: ['To put an end to something is to ', { a: 'abolish', d: ['oppose', 'secede', 'intimidate', 'segregate'] }, ' it.'] },
+    { n: 16, t: ['Tennessee rewrote its State Constitution ', { a: '3', d: ['1', '2', '5', '10'] }, ' times to keep up with changing times.'] },
+    { n: 17, t: ['The ', { a: 'Freedmen’s Bureau', d: ['Fisk School', 'Black Codes', 'Ku Klux Klan', 'General Assembly'] }, ' was established in 1865 to help newly freed slaves and poor white people with basic needs.'] },
+    { n: 18, t: [{ a: 'Sampson Keeble', d: ['Clinton B. Fisk', 'John Ogden', 'Edward P. Smith', 'Erastus Milo Cravath'] }, ' was the first African-American elected to the Tennessee General Assembly in ', { a: '1872', d: ['1861', '1865', '1870', '1887'] }, '.'] },
+    { n: 19, t: ['The Fisk school was named after ', { a: 'Clinton B. Fisk', d: ['Sampson Keeble', 'Andrew Jackson', 'Sam Houston', 'James K. Polk'] }, ', and was founded by ', { a: 'John Ogden', d: ['Sampson Keeble', 'John Ross', 'John Sevier', 'John Donelson'] }, ', Rev ', { a: 'Erastus Milo Cravath', d: ['Sampson Keeble', 'Davy Crockett', 'Sequoyah', 'William Blount'] }, ', and Rev ', { a: 'Edward P. Smith', d: ['Sampson Keeble', 'John Ross', 'Major Ridge', 'William Bean'] }, ' in the city of ', { a: 'Nashville', d: ['Memphis', 'Knoxville', 'Chattanooga', 'Franklin'] }, '.'] },
+    { n: 20, t: ['The school was held in an old Union army ', { a: 'barracks', d: ['fort', 'church', 'courthouse', 'plantation'] }, '.'] },
+    { n: 21, t: ['State funds were often ', { a: 'less', d: ['more', 'higher', 'doubled', 'greater'] }, ' for black schools than the white schools.'] },
+    { n: 22, t: ['The first attendees to the Fisk School ranged in ages from ', { a: '7', d: ['3', '5', '10', '16'] }, ' to ', { a: '70', d: ['17', '18', '21', '50'] }, '.'] },
+    { n: 23, t: ['A person that takes the law into his/her own hands is a ', { a: 'vigilante', d: ['vagrant', 'delegate', 'politician', 'sheriff'] }, '.'] },
+    { n: 24, t: [{ a: 'Ku Klux Klan', d: ['Black Codes', 'Jim Crow Laws', 'Freedmen’s Bureau', 'Red Sticks'] }, ' was a hate group that used illegal tactics, violence, and intimidation to try to restrict African-American rights.'] },
+    { n: 25, t: ['To keep African-Americans ', { a: 'poor', d: ['rich', 'busy', 'quiet', 'healthy'] }, ' and ', { a: 'uneducated', d: ['educated', 'employed', 'wealthy', 'happy'] }, ' was the main objective of the Black Codes.'] },
+    { n: 26, t: ['To frighten or threaten someone to persuade them to do what you want them to is to ', { a: 'intimidate', d: ['segregate', 'oppose', 'abolish', 'secede'] }, '.'] },
+    { n: 27, t: ['According to the ', { a: 'Black Codes', d: ['Jim Crow Laws', 'poll tax', 'Freedmen’s Bureau', 'Constitution'] }, ' farming was the only job an African-American could do.'] },
+    { n: 28, t: ['A person that wanders and has no permanent house or employment is said to be ', { a: 'vagrant', d: ['vigilante', 'loyal', 'inferior', 'segregated'] }, '.'] },
+    { n: 29, t: ['The main objective of the ', { a: 'Jim Crow Laws', d: ['Black Codes', 'poll tax', 'Freedmen’s Bureau', 'Ku Klux Klan'] }, ' was segregation of the races.'] },
+    { n: 30, t: [{ a: '13', d: ['3', '7', '30', '100'] }, ' African-Americans were voted to the Tennessee General Assembly from the years ', { a: '1872', d: ['1861', '1865', '1870', '1796'] }, ' to ', { a: '1887', d: ['1870', '1875', '1900', '1950'] }, '.'] },
+    { n: 31, t: ['Because of ', { a: 'angry', d: ['happy', 'loyal', 'poor', 'quiet'] }, ' white men, mobs, unfair treatment, and little power to govern, African-Americans were absent in the TN General Assembly until the ', { a: '1960s', d: ['1870s', '1900s', '1920s', '1990s'] }, '.'] },
+    { n: 32, t: ['The Black Codes and Jim Crow Laws were both put in place to be blatantly ', { a: 'discriminatory', d: ['loyal', 'inferior', 'fair', 'helpful'] }, ' towards newly freed African-Americans.'] },
+    { n: 33, t: ['The facilities African-Americans were made to use were far ', { a: 'inferior', d: ['superior', 'equal', 'similar', 'loyal'] }, ' to their white counterparts. (lower quality)'] }
+  ];
+
   var LEVELS = [
     { id: 'ch15-16', n: 1, name: 'Ch 15–16', items: ITEMS_1 },
     { id: 'ch17-19', n: 2, name: 'Ch 17, 18 & 19', items: ITEMS_2 },
     { id: 'ch20-22', n: 3, name: 'Ch 20–22', items: ITEMS_3 },
-    { id: 'ch23-25', n: 4, name: 'Ch 23–25', items: ITEMS_4 }
+    { id: 'ch23-25', n: 4, name: 'Ch 23–25', items: ITEMS_4 },
+    { id: 'ch26-28', n: 5, name: 'Ch 26–28', items: ITEMS_5 }
   ];
 
   // Flatten each level to one card per blank.
